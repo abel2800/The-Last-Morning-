@@ -1,0 +1,6 @@
+jsonschema>=4.20,<5
+PyYAML>=6.0,<7
+python-dotenv>=1.0,<2
+google-genai>=2.25.0
+pytest>=8.0,<9
+imageio-ffmpeg>=0.5,<1

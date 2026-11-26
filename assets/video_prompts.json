@@ -1,0 +1,84 @@
+{
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "title": "A New Life",
+      "duration_seconds": 8,
+      "image": "assets/keyframes/scene_01.jpg",
+      "output_clip": "assets/video_generated/scene_01.mp4",
+      "prompt": "Create a landscape 16:9 clip, 1920x1080 if supported. Animate the supplied image as the exact opening frame. Preserve the same characters, animal count, fur colors, markings, setting, and composition. Use gentle, physically plausible motion matching this scene; keep the camera stable and cinematic. No morphing, flicker, extra limbs, new characters, text, or watermark. Scene direction: Slowly move through the peaceful shelter, subtle dawn light, protective mother breathing gently, newborn calf lifting its head, natural soft camera movement."
+    },
+    {
+      "scene_id": "scene_02",
+      "title": "Mother's Love",
+      "duration_seconds": 8,
+      "image": "assets/keyframes/scene_02.jpg",
+      "output_clip": "assets/video_generated/scene_02.mp4",
+      "prompt": "Create a landscape 16:9 clip, 1920x1080 if supported. Animate the supplied image as the exact opening frame. Preserve the same characters, animal count, fur colors, markings, setting, and composition. Use gentle, physically plausible motion matching this scene; keep the camera stable and cinematic. No morphing, flicker, extra limbs, new characters, text, or watermark. Scene direction: Gentle close-up and caring movement, Mama nuzzles Mimi, Mimi stands on wobbly legs and drinks milk, tender restrained motion."
+    },
+    {
+      "scene_id": "scene_03",
+      "title": "Childhood",
+      "duration_seconds": 9,
+      "image": "assets/keyframes/scene_03.jpg",
+      "output_clip": "assets/video_generated/scene_03.mp4",
+      "prompt": "Create a landscape 16:9 clip, 1920x1080 if supported. Animate the supplied image as the exact opening frame. Preserve the same characters, animal count, fur colors, markings, setting, and composition. Use gentle, physically plausible motion matching this scene; keep the camera stable and cinematic. No morphing, flicker, extra limbs, new characters, text, or watermark. Scene direction: Playful side tracking shot, Mimi trots through grass and leaps gently toward floating butterflies, natural joyful motion."
+    },
+    {
+      "scene_id": "scene_04",
+      "title": "Growing Up",
+      "duration_seconds": 8,
+      "image": "assets/keyframes/scene_04.jpg",
+      "output_clip": "assets/video_generated/scene_04.mp4",
+      "prompt": "Create a landscape 16:9 clip, 1920x1080 if supported. Animate the supplied image as the exact opening frame. Preserve the same characters, animal count, fur colors, markings, setting, and composition. Use gentle, physically plausible motion matching this scene; keep the camera stable and cinematic. No morphing, flicker, extra limbs, new characters, text, or watermark. Scene direction: Slow circular camera movement around Mama and growing Mimi, subtle cinematic passage of time, gentle wind and peaceful emotional bond."
+    },
+    {
+      "scene_id": "scene_05",
+      "title": "Village Life",
+      "duration_seconds": 9,
+      "image": "assets/keyframes/scene_05.jpg",
+      "output_clip": "assets/video_generated/scene_05.mp4",
+      "prompt": "Create a landscape 16:9 clip, 1920x1080 if supported. Animate the supplied image as the exact opening frame. Preserve the same characters, animal count, fur colors, markings, setting, and composition. Use gentle, physically plausible motion matching this scene; keep the camera stable and cinematic. No morphing, flicker, extra limbs, new characters, text, or watermark. Scene direction: Relaxed village-path tracking shot following young Mimi, distant people, swaying grass and soft breeze, natural peaceful movement."
+    },
+    {
+      "scene_id": "scene_06",
+      "title": "Meskel Preparations",
+      "duration_seconds": 9,
+      "image": "assets/keyframes/scene_06.jpg",
+      "output_clip": "assets/video_generated/scene_06.mp4",
+      "prompt": "Create a landscape 16:9 clip, 1920x1080 if supported. Animate the supplied image as the exact opening frame. Preserve the same characters, animal count, fur colors, markings, setting, and composition. Use gentle, physically plausible motion matching this scene; keep the camera stable and cinematic. No morphing, flicker, extra limbs, new characters, text, or watermark. Scene direction: Slow pan across flowers and decorations, family members prepare respectfully, bonfire elements visible without flame or graphic imagery."
+    },
+    {
+      "scene_id": "scene_07",
+      "title": "The Last Morning",
+      "duration_seconds": 10,
+      "image": "assets/keyframes/scene_07.jpg",
+      "output_clip": "assets/video_generated/scene_07.mp4",
+      "prompt": "Create a landscape 16:9 clip, 1920x1080 if supported. Animate the supplied image as the exact opening frame. Preserve the same characters, animal count, fur colors, markings, setting, and composition. Use gentle, physically plausible motion matching this scene; keep the camera stable and cinematic. No morphing, flicker, extra limbs, new characters, text, or watermark. Scene direction: Intimate slow push-in alternating subtle glances, gentle morning breeze, separation implied with distance and quiet composition."
+    },
+    {
+      "scene_id": "scene_08",
+      "title": "An Empty Shelter",
+      "duration_seconds": 8,
+      "image": "assets/keyframes/scene_08.jpg",
+      "output_clip": "assets/video_generated/scene_08.mp4",
+      "prompt": "Create a landscape 16:9 clip, 1920x1080 if supported. Animate the supplied image as the exact opening frame. Preserve the same characters, animal count, fur colors, markings, setting, and composition. Use gentle, physically plausible motion matching this scene; keep the camera stable and cinematic. No morphing, flicker, extra limbs, new characters, text, or watermark. Scene direction: Static emotional frame with a subtle slow zoom, Mama's ears and head move gently toward the empty resting space."
+    },
+    {
+      "scene_id": "scene_09",
+      "title": "The Celebration",
+      "duration_seconds": 10,
+      "image": "assets/keyframes/scene_09.jpg",
+      "output_clip": "assets/video_generated/scene_09.mp4",
+      "prompt": "Create a landscape 16:9 clip, 1920x1080 if supported. Animate the supplied image as the exact opening frame. Preserve the same characters, animal count, fur colors, markings, setting, and composition. Use gentle, physically plausible motion matching this scene; keep the camera stable and cinematic. No morphing, flicker, extra limbs, new characters, text, or watermark. Scene direction: Slow cinematic pull-back from Mama to the warm distant celebration, emotional visual contrast, gentle natural movement."
+    },
+    {
+      "scene_id": "scene_10",
+      "title": "Final Message",
+      "duration_seconds": 6,
+      "image": "assets/keyframes/scene_10.jpg",
+      "output_clip": "assets/video_generated/scene_10.mp4",
+      "prompt": "Create a landscape 16:9 clip, 1920x1080 if supported. Animate the supplied image as the exact opening frame. Preserve the same characters, animal count, fur colors, markings, setting, and composition. Use gentle, physically plausible motion matching this scene; keep the camera stable and cinematic. No morphing, flicker, extra limbs, new characters, text, or watermark. Scene direction: Slow close-up on the yellow Meskel flower, petals moving gently in a warm breeze, cinematic fade to title card."
+    }
+  ]
+}

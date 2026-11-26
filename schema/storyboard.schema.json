@@ -1,0 +1,94 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.local/storyboard.schema.json",
+  "title": "The Last Morning of Meskel Storyboard",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["project", "characters", "scenes"],
+  "properties": {
+    "project": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["title", "target_duration_seconds", "vertical_aspect_ratio", "horizontal_aspect_ratio", "frame_rate", "disclosure", "cultural_note"],
+      "properties": {
+        "title": {"type": "string", "minLength": 1},
+        "target_duration_seconds": {"type": "integer", "minimum": 45, "maximum": 90},
+        "vertical_aspect_ratio": {"const": "9:16"},
+        "horizontal_aspect_ratio": {"const": "16:9"},
+        "frame_rate": {"const": 24},
+        "disclosure": {"const": "Created with AI."},
+        "cultural_note": {"type": "string", "minLength": 1}
+      }
+    },
+    "characters": {
+      "type": "object",
+      "minProperties": 1,
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["name", "age_state", "appearance", "reference_image"],
+        "properties": {
+          "name": {"type": "string", "minLength": 1},
+          "age_state": {"type": "string", "minLength": 1},
+          "appearance": {"type": "string", "minLength": 1},
+          "reference_image": {"type": "string", "minLength": 1},
+          "reference_images": {"type": "array", "items": {"type": "string", "minLength": 1}}
+        }
+      }
+    },
+    "scenes": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 20,
+      "items": {"$ref": "#/$defs/scene"}
+    }
+  },
+  "$defs": {
+    "scene": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id", "number", "title", "duration", "narration", "narration_am",
+        "visual_description",
+        "image_prompt", "video_prompt", "character_references", "camera_direction",
+        "environment", "lighting", "aspect_ratio", "generation_settings",
+        "output_paths", "asset_status", "shot_animation"
+      ],
+      "properties": {
+        "id": {"type": "string", "pattern": "^scene_[0-9]{2}$"},
+        "number": {"type": "integer", "minimum": 1},
+        "title": {"type": "string", "minLength": 1},
+        "duration": {"type": "number", "exclusiveMinimum": 0, "maximum": 30},
+        "narration": {"type": "string", "minLength": 1},
+        "narration_am": {"type": "string", "minLength": 1},
+        "visual_description": {"type": "string", "minLength": 1},
+        "image_prompt": {"type": "string", "minLength": 1},
+        "video_prompt": {"type": "string", "minLength": 1},
+        "character_references": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+        "camera_direction": {"type": "string", "minLength": 1},
+        "environment": {"type": "string", "minLength": 1},
+        "lighting": {"type": "string", "minLength": 1},
+        "aspect_ratio": {"const": "16:9"},
+        "generation_settings": {
+          "type": "object",
+          "additionalProperties": true,
+          "required": ["seed", "guidance", "style"]
+        },
+        "output_paths": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["keyframe", "shot", "narration", "subtitles"],
+          "properties": {
+            "keyframe": {"type": "string", "minLength": 1},
+            "shot": {"type": "string", "minLength": 1},
+            "narration": {"type": "string", "minLength": 1},
+            "subtitles": {"type": "string", "minLength": 1}
+          }
+        },
+        "asset_status": {"enum": ["not_started", "generated", "cached", "failed"]},
+        "shot_animation": {"enum": ["zoom_in", "zoom_out", "pan_left", "pan_right", "pan_up", "pan_down", "gentle_movement"]},
+        "title_text": {"type": "string", "minLength": 1}
+      }
+    }
+  }
+}

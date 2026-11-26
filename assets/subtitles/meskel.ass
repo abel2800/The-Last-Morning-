@@ -1,0 +1,36 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Arial,36,&H00FFFFFF,&H000000FF,&H80000000,&H80000000,0,0,0,0,100,100,0,0,1,2,1,2,110,110,54,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:05.96,Default,,0,0,0,,In the beautiful hills of Gurage, beneath\Nthe morning sun, a little life began.
+Dialogue: 0,0:00:06.00,0:00:08.66,Default,,0,0,0,,His world was small, but it was perfect.
+Dialogue: 0,0:00:08.72,0:00:11.58,Default,,0,0,0,,His mother's warmth was everything he\Nknew.
+Dialogue: 0,0:00:11.58,0:00:15.02,Default,,0,0,0,,He ran, he played, he chased butterflies.
+Dialogue: 0,0:00:15.08,0:00:17.94,Default,,0,0,0,,Every day brought a new adventure.
+Dialogue: 0,0:00:17.95,0:00:19.59,Default,,0,0,0,,The days became months.
+Dialogue: 0,0:00:19.65,0:00:21.80,Default,,0,0,0,,The little calf grew stronger.
+Dialogue: 0,0:00:21.86,0:00:26.42,Default,,0,0,0,,But no matter how big he became, he was\Nstill Mama's little one.
+Dialogue: 0,0:00:26.45,0:00:31.95,Default,,0,0,0,,He knew the people, the fields, the\Nfamiliar paths, and the sounds of home.
+Dialogue: 0,0:00:32.01,0:00:36.49,Default,,0,0,0,,He thought life would always be this\Nbeautiful.
+Dialogue: 0,0:00:36.50,0:00:37.77,Default,,0,0,0,,Then came Meskel.
+Dialogue: 0,0:00:37.83,0:00:40.17,Default,,0,0,0,,The village began to celebrate.
+Dialogue: 0,0:00:40.23,0:00:43.46,Default,,0,0,0,,Everyone was preparing for the special\Nday.
+Dialogue: 0,0:00:43.50,0:00:46.64,Default,,0,0,0,,But that morning, something was different.
+Dialogue: 0,0:00:46.70,0:00:48.42,Default,,0,0,0,,Mama didn't follow him.
+Dialogue: 0,0:00:48.48,0:00:52.14,Default,,0,0,0,,And for the first time, he didn't\Nunderstand why.
+Dialogue: 0,0:00:52.16,0:00:54.27,Default,,0,0,0,,He only wanted one more morning.
+Dialogue: 0,0:00:54.33,0:00:56.37,Default,,0,0,0,,One more run through the grass.
+Dialogue: 0,0:00:56.43,0:00:58.66,Default,,0,0,0,,One more moment beside his mother.
+Dialogue: 0,0:00:58.70,0:01:01.25,Default,,0,0,0,,The village celebrated Meskel.
+Dialogue: 0,0:01:01.31,0:01:05.63,Default,,0,0,0,,But somewhere, a mother was missing her\Nlittle one.
+Dialogue: 0,0:01:05.66,0:01:08.35,Default,,0,0,0,,Every celebration has a story.
+Dialogue: 0,0:01:08.41,0:01:10.29,Default,,0,0,0,,Some are never heard.

@@ -1,0 +1,56 @@
+providers:
+  image: provided
+  video: gemini_omni
+  narration: addis
+  music: local_fallback
+
+generation:
+  mock: false
+  retries: 3
+  retry_base_seconds: 2
+  timeout_seconds: 120
+
+paths:
+  storyboard: storyboard.json
+  runs_log: runs.jsonl
+  cache: .pipeline-cache.json
+  output_dir: outputs
+  generated_video_dir: assets/video_generated
+  publish_video_dir: public/videos
+
+video:
+  model: gemini-omni-1.2-flash
+  aspect_ratio: "16:9"
+  resolution: 720p
+  min_duration_seconds: 3
+  max_duration_seconds: 15
+  timeout_seconds: 300
+
+narration:
+  language: am
+  fallback: gemini
+  model: gemini-3.8-flash-tts
+  voice_name: Kore
+  voice_style: "Warm, clear, reflective Amharic narration with a measured pace."
+  sample_rate: 24000
+  voice_id: am-hamen
+  output_format: wav_44100
+  speaking_pace: 0.8
+  timeout_seconds: 180
+
+subtitles:
+  language: en
+  font_name: Arial
+  font_size_1080p: 36
+  font_size_720p: 28
+  font_size_480p: 22
+  max_line_chars: 42
+  max_lines: 2
+  margin_v: 54
+
+assembly:
+  fps: 24
+  crf: 18
+  audio_bitrate: 192k
+  normalize_loudness: true
+  music_volume_db: -18
